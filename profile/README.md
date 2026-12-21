@@ -31,9 +31,9 @@ Your company holds the licence. Fiantro is software that covers the IT requireme
 
 ## Stack
 
-- **Apps:** React 19, Vite, TanStack Router and Query, Tailwind CSS 4, installable PWA
+- **Apps:** React, Vite, TanStack Router and Query, Tailwind CSS, installable PWA
 - **API:** Node.js, TypeScript, NestJS on Fastify, shared Zod contracts
-- **Data:** PostgreSQL 17 with Drizzle ORM, exact decimal amounts, money invariants enforced by database triggers
+- **Data:** PostgreSQL with Drizzle ORM, exact decimal amounts, money invariants enforced by database triggers
 - **Reliability:** transactional outbox, job queue with leases and retries, idempotency keys on every money command
 - **Security:** envelope encryption with AWS KMS or HashiCorp Vault, 2FA, role-based access, append-only audit trail
 
