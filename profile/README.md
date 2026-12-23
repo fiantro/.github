@@ -42,7 +42,7 @@ Providers (custody, KYT, banks and payment rails, card issuing, FX rates) connec
 ## How it is delivered
 
 - **Fiantro cloud:** a dedicated instance with its own database and encryption keys, run and updated by us
-- **Your cloud:** AWS, Google Cloud or Azure in your account and region
+- **Your cloud:** AWS, Google Cloud or Azure in your account and region, on the Enterprise plan under a licence agreement
 - **Source licence:** for large teams, by separate agreement
 
 Pricing is on request.
