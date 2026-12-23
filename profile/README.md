@@ -20,7 +20,7 @@ Fiantro is a ready core banking platform for e-money institutions, payment insti
 | **Back office** | KYC, payments, AML alerts, tariffs, treasury, reconciliation, roles and an audit trail |
 | **Ledger** | Double entry for crypto and fiat in one book; balances change only in the database |
 | **Crypto** | Wallets through custodians, deposits, withdrawals with four-eyes approval, KYT, Travel Rule |
-| **Fiat** | EUR, USD, CHF and GBP accounts; SEPA, SEPA Instant, SWIFT, internal transfers, FX |
+| **Fiat** | EUR, USD, CHF, GBP and other currency accounts; SEPA, SEPA Instant, SWIFT, internal transfers, FX |
 | **AML** | Rules changed only with a second signature, alerts, AML hold and returns |
 
 ## Built around EU rules
